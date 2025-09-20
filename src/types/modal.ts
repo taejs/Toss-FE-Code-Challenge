@@ -6,7 +6,7 @@ export type TModalButton = {
 
 export type TModal = {
     title: string,
-    description: string,
+    description?: string,
     buttons?: TModalButton[],
     onSubmit?: (data: unknown) => void;
     onCancel?: () => void;

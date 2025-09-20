@@ -13,18 +13,19 @@ const Modal = ({title, description, onSubmit}: TProps) => {
   const { register, handleSubmit } = useForm();
 
   return (
-    <div>
-        {title && <h1>{title}</h1>}
-        {description && <p>{description}</p>}
-        <form onSubmit={handleSubmit(onSubmit)}>
-            <input {...register("firstName")} />
-            <select {...register("gender")}>
-                <option value="female">female</option>
-                <option value="male">male</option>
-                <option value="other">other</option>
-            </select>
-            <input type="submit" />
-        </form>
+    <div className="fixed inset-0 z-50 flex items-center justify-center">
+        <div className="absolute inset-0 bg-black/50 backdrop-blur-sm" />
+        <div className="relative w-[400px] rounded-xl bg-white p-6 overflow-y-auto">
+            {title && <h1 className="mb-5 text-xl font-semibold">{title}</h1>}
+            {description && <p>{description}</p>}
+            <form onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-2">
+                <legend>이메일을 입력해주세요</legend>
+                <input className="border rounded-xl" {...register("email")} />
+                <legend>GitHub Repository 링크를 기입해주세요</legend>
+                <input className="border rounded-xl" {...register("link")} />
+                <input className="bg-[#0064FF] py-3 text-white rounded-xl" type="submit" value="제출"/>
+            </form>
+        </div>
     </div>);
 };
 

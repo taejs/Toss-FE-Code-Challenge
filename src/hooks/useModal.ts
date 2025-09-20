@@ -6,7 +6,7 @@ const useModal = () => {
     const {setModal} = useModalStore();
 
     const openModal = useCallback(async (modal: TModal) => {
-        return new Promise((resolve, reject) => {
+        return new Promise((resolve) => {
             const handleSubmit = (data: unknown) => {
                 resolve(data);
                 setModal(null);

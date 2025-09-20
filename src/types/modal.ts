@@ -9,6 +9,7 @@ export type TModal = {
     description: string,
     buttons?: TModalButton[],
     onSubmit?: (data: unknown) => void;
+    onCancel?: () => void;
 }
 
 export type TModalState = {

@@ -15,6 +15,7 @@ const ModalProvider = () => {
             title={modal?.title}
             description={modal?.description}
             buttons={modal?.buttons}
+            onSubmit={modal?.onSubmit}
         />,
         document.body
     );

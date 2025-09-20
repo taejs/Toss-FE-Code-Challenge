@@ -1,6 +1,7 @@
 {
   "compileOnSave": false,
   "compilerOptions": {
+    "target": "esnext",
     "jsx": "react-jsx",
     "module": "preserve",
     "moduleResolution": "bundler",
